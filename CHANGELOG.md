@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.6a5](https://github.com/OpenVoiceOS/ovos-skill-ggwave/tree/0.5.6a5) (2026-12-24)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-ggwave/compare/0.5.6a4...0.5.6a5)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#96](https://github.com/OpenVoiceOS/ovos-skill-ggwave/pull/96) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.5.6a4](https://github.com/OpenVoiceOS/ovos-skill-ggwave/tree/0.5.6a4) (2026-10-29)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-ggwave/compare/0.5.6a3...0.5.6a4)
