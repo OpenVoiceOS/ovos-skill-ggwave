@@ -45,7 +45,8 @@ Add the plugin to `mycroft.conf`:
 }
 ```
 
-The stable release 0.5.0 of `ovos-dinkum-listener` reads this section only inside the `listener` section.
+The stable release 0.5.0 of `ovos-dinkum-listener` loads the plugin only when the same section is also inside the `listener` section.
+The plugin reads its own settings, such as `listen_timeout` and `start_enabled`, from the top-level section.
 Restart OpenVoiceOS after these steps.
 
 While the plugin listens, an audio code from a nearby speaker can send bus messages and ask for package installs.

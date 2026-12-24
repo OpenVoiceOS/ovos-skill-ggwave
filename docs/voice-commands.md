@@ -49,6 +49,7 @@ See [State of the listener](bus-messages.md#state-of-the-listener).
 
 The table gives one sentence for each request in some of the languages.
 Each sentence comes from the intent files of that language.
+For da-DK, the names of the audio codes come from `ggwave.entity`.
 
 | Language | Turn on | Turn off |
 | :--- | :--- | :--- |
@@ -71,7 +72,7 @@ To print all the languages of the skill, run this command in a clone:
 ls ovos_skill_ggwave/locale
 ```
 
-To correct a sentence or an answer, change the files in the folder of that language.
+To correct a sentence or an answer, or to translate the skill, use [OVOS Localize](https://openvoiceos.github.io/beta-technical-manual/ovos-localize-tutorial/).
 
 ---
 
