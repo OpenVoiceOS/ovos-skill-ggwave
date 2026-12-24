@@ -69,7 +69,8 @@ Other languages work too, for example "inicia ggwave" (pt-PT), "démarre ggwave"
   The [bus messages page](docs/bus-messages.md#state-of-the-listener) gives the cause.
 - After a request to turn on, the prerelease plugin turns the listener off after its `listen_timeout`.
   The default is 300 seconds. The "15 minutes" in the answer does not set this time.
-- With a `listen_timeout` of 0 or less, the plugin listens until the listener service restarts.
+- With a `listen_timeout` of 0 or less, the plugin has no off timer.
+  It listens until the listener service restarts, or until a program sends `ovos.ggwave.disable` on the message bus.
 - A restart of the listener service stops the listener, unless the plugin setting `start_enabled` is true.
 
 ## Settings

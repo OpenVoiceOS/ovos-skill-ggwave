@@ -56,7 +56,8 @@ The prerelease plugin stops on its own timer. A second request to turn on starts
 
 When the skill receives `ggwave.enabled`, it schedules the event `ggwave.timeout` 900 seconds later.
 At that time the skill sets its state to off. It sends no message to the plugin.
-A voice request to turn off cancels this event.
+When the state is on, a voice request to turn off cancels this event.
+The message `ggwave.disabled` does not cancel it.
 
 ---
 

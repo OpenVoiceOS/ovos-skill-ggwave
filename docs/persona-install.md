@@ -48,7 +48,8 @@ It installs a package only when `mycroft.conf` allows it:
 }
 ```
 
-`ovos-persona` reads this persona folder, unless its `personas_path` setting names a different folder.
+`ovos-persona` reads this persona folder when it starts, unless its `personas_path` setting names a different folder.
+To load the persona, restart OpenVoiceOS after the package installs finish.
 
 ## Store setting
 

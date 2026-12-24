@@ -86,7 +86,10 @@ rows = table("bus-messages.md", "Message", "What the skill does")
 check({text(r[0]) for r in rows} == listened, f"received messages differ from {sorted(listened)}")
 rows = table("bus-messages.md", "Message", "When")
 check({text(r[0]) for r in rows} == sent, f"sent messages differ from {sorted(sent)}")
-check(f"{timeout} seconds" in PAGES["bus-messages.md"], f"timer is not {timeout} seconds")
+found = set(re.findall(r"(\d+) seconds", PAGES["bus-messages.md"]))
+check(found == {str(timeout)}, f"timers {sorted(found)} differ from {timeout} seconds")
+sounds = {n.value for n in ast.walk(tree) if isinstance(n, ast.Constant) and str(n.value).endswith(".mp3")}
+check(set(re.findall(r"snd/\w+\.mp3", PAGES["bus-messages.md"])) == sounds, f"sounds differ from {sorted(sounds)}")
 
 # skill id
 entry = re.search(r'\[project\.entry-points\."opm\.skill"\]\n"([^"]+)"', (ROOT / "pyproject.toml").read_text())
